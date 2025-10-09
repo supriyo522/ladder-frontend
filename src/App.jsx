@@ -102,7 +102,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <h1>Snakes and Ladders</h1>
+   <h1>Snake & Ladders</h1>
       <p className="subtitle">Exact 100 is required to win. Land on a ladder to climb up, a snake to slide down.</p>
 
       <div className="board">{renderBoard()}</div>
@@ -111,7 +111,7 @@ export default function App() {
         <p className="turn">Current Turn: Player {currentPlayer + 1}</p>
         {diceValue && <p className="dice">Dice Rolled: {diceValue}</p>}
         {!winner && <button onClick={rollDice}>Roll Dice</button>}
-        <button onClick={resetGame}>Restart</button>
+      <button onClick={resetGame}>Reset</button>
       </div>
 
       {winner && <h2 className="winner">{winner}</h2>}
